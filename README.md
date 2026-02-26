@@ -1,4 +1,4 @@
-# MyCrypt V1 - Strumento di Cifratura File Professionale in C
+# MyCrypt - Strumento di Cifratura File Professionale in C
 
 MyCrypt è un'utility a riga di comando per la cifratura e decifratura di file, sviluppata con un focus particolare sulla robustezza algoritmica e la pulizia del codice. Implementa un sistema di derivazione della chiave e verifica dinamica tramite Salt.
 ## 🚀 Caratteristiche Principali
